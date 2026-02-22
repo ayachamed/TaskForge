@@ -44,6 +44,3 @@ Le projet suit une structure modulaire stricte pour garantir la lisibilité et l
 2. Installer les dépendances : `npm install`.
 3. Lancer le serveur de données : `npm run server`.
 4. Lancer l'application : `npm run dev`.
-
----
-*Réalisé pour le Glowing Day - Technical Validation*
