@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+    --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+    --font-display: 'Outfit', 'Inter', system-ui, sans-serif;
+}
+
+@layer base {
+
+    html,
+    body {
+        @apply transition-colors duration-200;
+    }
+
+    body {
+        @apply bg-slate-50 dark:bg-zinc-950 text-slate-900 dark:text-slate-100 font-sans antialiased;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    .font-display {
+        @apply font-display tracking-tight;
+    }
+}
+
+/* Force Tailwind to recognize the .dark class on the root for dark: utility classes */
+@variant dark (&:where(.dark, .dark *));

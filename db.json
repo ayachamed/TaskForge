@@ -1,0 +1,118 @@
+{
+  "tickets": [
+    {
+      "id": "1",
+      "title": "Mise en place de l'architecture React",
+      "description": "Initialiser le projet avec Vite et configurer le dossier src selon les exigences du Glowing Day.",
+      "priority": "Critical",
+      "status": "Done",
+      "dueDate": "2026-02-15",
+      "tags": [
+        "Dev",
+        "Architecture"
+      ],
+      "assignee": "Mohamed"
+    },
+    {
+      "id": "2",
+      "title": "Intégration du Design System",
+      "description": "Configurer Tailwind CSS 4 et importer les polices Google Fonts (Inter & Outfit).",
+      "priority": "Major",
+      "status": "Done",
+      "dueDate": "2026-02-18",
+      "tags": [
+        "Design",
+        "UI"
+      ],
+      "assignee": "Mohamed"
+    },
+    {
+      "id": "3",
+      "title": "Développement du Dashboard Scrum",
+      "description": "Créer la vue par colonnes et implémenter le filtrage des tickets par statut.",
+      "priority": "Major",
+      "status": "Done",
+      "dueDate": "2026-02-20",
+      "tags": [
+        "Frontend"
+      ],
+      "assignee": "Mohamed"
+    },
+    {
+      "id": "4",
+      "title": "Gestion de l'Authentification Locale",
+      "description": "Implémenter le flux Login/SignUp avec Context API et persistance localStorage.",
+      "priority": "Critical",
+      "status": "In Progress",
+      "dueDate": "2026-02-25",
+      "tags": [
+        "Security",
+        "Auth"
+      ],
+      "assignee": "Jean Dupont"
+    },
+    {
+      "id": "5",
+      "title": "Vue Calendrier Interactive",
+      "description": "Utiliser date-fns pour générer une vue mensuelle et afficher les échéances des tickets.",
+      "priority": "Minor",
+      "status": "In Progress",
+      "dueDate": "2026-02-28",
+      "tags": [
+        "Feature",
+        "Calendar"
+      ],
+      "assignee": "Jean Dupont"
+    },
+    {
+      "id": "6",
+      "title": "Optimisation des Performances",
+      "description": "Appliquer useMemo et useCallback sur les composants critiques pour la démo PM.",
+      "priority": "Major",
+      "status": "Backlog",
+      "dueDate": "2026-03-05",
+      "tags": [
+        "Optimization"
+      ],
+      "assignee": "Mohamed"
+    },
+    {
+      "id": "7",
+      "title": "Finalisation du README",
+      "description": "Rédiger la documentation technique complète pour la validation Glowing Day.",
+      "priority": "Minor",
+      "status": "Backlog",
+      "dueDate": "2026-03-07",
+      "tags": [
+        "Documentation"
+      ],
+      "assignee": "Unassigned"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "Mohamed",
+      "email": "ayacha@example.com",
+      "password": "password"
+    },
+    {
+      "id": "2",
+      "name": "Jean Dupont",
+      "email": "jean@example.com",
+      "password": "password"
+    },
+    {
+      "id": "81220e13-64e1-4d04-a64f-808cdedaa96c",
+      "name": "lll",
+      "email": "demo@example.com",
+      "password": "password"
+    },
+    {
+      "id": "840cbdc1-c0c5-4deb-9ed7-6611e25ecd09",
+      "name": "Mohamed Ayacha ",
+      "email": "ayachamed1919@gmail.com",
+      "password": "98383511"
+    }
+  ]
+}
